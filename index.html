@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO List</title>
+
+    <!-- Development Versionen (für Entwicklung, mit Warnungen und Debugging) -->
+    <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+
+    <!-- Production Versionen (für Live/Produktivbetrieb, minifiziert, schneller) -->
+    <!--
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+    -->
+
+    <!-- Babel für JSX im Browser -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <!-- Minimal Styling für semantische Tags -->
+    <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css">
+</head>
+
+<body>
+    <header>
+        <h1>📝 Todo Liste</h1>
+        <span>Hier können Aufgaben angelegt, abgeschlossen und gelöscht werden.</span>
+    </header>
+    <!-- Hier drin wird die React App gerendert -->
+    <main id="root"></main>
+    <!-- React Code -->
+    <script src="./script.js" type="text/babel"></script>
+</body>
+
+</html>
